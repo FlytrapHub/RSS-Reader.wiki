@@ -1,11 +1,11 @@
-# Rule
+## Rule
 - 수, 금요일에 PR을 작성한다.
     - 다 완성하지 못해도 PR을 작성한다.
 - PR에 어떤식으로 문제를 해결했는지 이내로 작성한다.
 - PR 하나당 규모는 300 code line 내외로 한다. (너무 큰 규모의 PR은 지양)
 - merge 후 브랜치는 함께 삭제합니다.
 
-# Git Flow (Branch Convention)
+## Git Flow (Branch Convention)
 
 ```
 main
@@ -14,9 +14,8 @@ main
     - week2/feat#29
 ```
 
-- 
 
-# Commit convention
+## Commit convention
 
 ```
 [TAG]: TITLE (#ISSUE_NUMBER)
@@ -35,7 +34,7 @@ e.g.) feat: RSS 주소 등록 기능 추가 (#19)
 - `**Remove` :  디렉토리 및 파일명 변경**
 
 
-# PR Template
+## PR Template
 
 - 제목은 key change를 요약해서 짓습니다.
 
@@ -45,5 +44,5 @@ e.g.) feat: RSS 주소 등록 기능 추가 (#19)
 ## 👩‍💻 To Reviewers
 
 ## Related to
-- #issue
+- #issueNumber
 ```
