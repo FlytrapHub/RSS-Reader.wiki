@@ -1,4 +1,5 @@
-## Set up environment
+## 실행 환경 설정
 
-## Run locally
+## 로컬 환경에서 실행
 
+## 
